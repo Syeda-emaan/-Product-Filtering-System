@@ -1,0 +1,604 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 15 Pro Max",
+      "description": "Experience the ultimate titanium design, A17 Pro chip, and advanced camera system.",
+      "price": 1199.99,
+      "discountPercentage": 10.5,
+      "rating": 4.9,
+      "category": "smartphones",
+      "thumbnail": "images/iphone.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S24 Ultra",
+      "description": "Unleash new levels of creativity and productivity with Galaxy AI and integrated S Pen.",
+      "price": 1299.00,
+      "discountPercentage": 12.0,
+      "rating": 4.8,
+      "category": "smartphones",
+      "thumbnail": "images/phone.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Google Pixel 8 Pro",
+      "description": "The all-pro phone engineered by Google with the best photo editing features.",
+      "price": 999.00,
+      "discountPercentage": 15.0,
+      "rating": 4.7,
+      "category": "smartphones",
+      "thumbnail": "images/android.jpg"
+    },
+    {
+      "id": 4,
+      "title": "OnePlus 12",
+      "description": "Fast and smooth flagship performance with Trinity Engine and Hasselblad Camera.",
+      "price": 799.99,
+      "discountPercentage": 8.5,
+      "rating": 4.6,
+      "category": "smartphones",
+      "thumbnail": "images/a.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Xiaomi 14 Ultra",
+      "description": "Leica professional optics system with ultra-large 1-inch main camera sensor.",
+      "price": 1099.00,
+      "discountPercentage": 11.0,
+      "rating": 4.5,
+      "category": "smartphones",
+      "thumbnail": "images/b.jpg"
+    },
+    {
+      "id": 6,
+      "title": "MacBook Pro 16 M3",
+      "description": "The most advanced chips ever built for personal computers. Incredible battery life.",
+      "price": 2499.00,
+      "discountPercentage": 5.0,
+      "rating": 4.9,
+      "category": "laptops",
+      "thumbnail": "images/l.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Dell XPS 15",
+      "description": "Stunning OLED display with powerful performance for creators and professionals.",
+      "price": 1899.99,
+      "discountPercentage": 10.0,
+      "rating": 4.6,
+      "category": "laptops",
+      "thumbnail": "images/laptop.jpg"
+    },
+    {
+      "id": 8,
+      "title": "ASUS ROG Zephyrus G14",
+      "description": "Ultimate portable gaming laptop with AMD Ryzen 9 and Nvidia RTX 4070 graphics.",
+      "price": 1599.00,
+      "discountPercentage": 14.0,
+      "rating": 4.8,
+      "category": "laptops",
+      "thumbnail": "images/laptop1.jpg"
+    },
+    {
+      "id": 9,
+      "title": "HP Spectre x360",
+      "description": "Premium 2-in-1 convertible laptop with stunning design and touch display.",
+      "price": 1399.99,
+      "discountPercentage": 12.5,
+      "rating": 4.5,
+      "category": "laptops",
+      "thumbnail": "images/dell.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Lenovo ThinkPad X1 Carbon",
+      "description": "The gold standard for business laptops with carbon-fiber chassis and elite security.",
+      "price": 1699.00,
+      "discountPercentage": 7.0,
+      "rating": 4.7,
+      "category": "laptops",
+      "thumbnail": "images/ax.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Sleek Velvet Accent Chair",
+      "description": "Add modern elegance to your living space with this comfortable velvet upholstered chair.",
+      "price": 249.99,
+      "discountPercentage": 15.0,
+      "rating": 4.6,
+      "category": "furniture",
+      "thumbnail": "images/chair.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Minimalist Wooden Coffee Table",
+      "description": "Handcrafted solid oak wood coffee table with clean lines and sturdy base.",
+      "price": 189.00,
+      "discountPercentage": 10.0,
+      "rating": 4.4,
+      "category": "furniture",
+      "thumbnail": "images/clock.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Modern 3-Seater Sofa",
+      "description": "Spacious and comfortable fabric sofa with memory foam cushions and wooden legs.",
+      "price": 799.00,
+      "discountPercentage": 20.0,
+      "rating": 4.7,
+      "category": "furniture",
+      "thumbnail": "images/sofa.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Ergonomic Office Chair",
+      "description": "Adjustable lumbar support, armrests, and breathable mesh back for home offices.",
+      "price": 159.99,
+      "discountPercentage": 18.0,
+      "rating": 4.5,
+      "category": "furniture",
+      "thumbnail": "images/chair2.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Rustic Bookshelf",
+      "description": "5-tier industrial style storage rack with metal frame and natural wood shelves.",
+      "price": 129.50,
+      "discountPercentage": 5.0,
+      "rating": 4.3,
+      "category": "furniture",
+      "thumbnail": "images/book.jpg"
+    },
+    {
+      "id": 16,
+      "title": "L-Shaped Corner Desk",
+      "description": "Large workspace computer desk with storage shelves, ideal for study or gaming.",
+      "price": 210.00,
+      "discountPercentage": 15.5,
+      "rating": 4.6,
+      "category": "furniture",
+      "thumbnail": "images/setup.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Queen Size Bed Frame",
+      "description": "Upholstered platform bed frame with geometric tufted headboard and wood slats.",
+      "price": 349.99,
+      "discountPercentage": 10.0,
+      "rating": 4.7,
+      "category": "furniture",
+      "thumbnail": "images/bed.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Floating TV Console",
+      "description": "Wall-mounted entertainment center with cable management and storage drawers.",
+      "price": 175.00,
+      "discountPercentage": 12.0,
+      "rating": 4.4,
+      "category": "furniture",
+      "thumbnail": "images/house.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Retro bedside Table",
+      "description": "Mid-century modern nightstand with two drawers and solid wood legs.",
+      "price": 89.99,
+      "discountPercentage": 8.0,
+      "rating": 4.2,
+      "category": "furniture",
+      "thumbnail": "images/side.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Smart LED Table Lamp",
+      "description": "Dimmable bedside light compatible with Alexa and Google Home Assistant.",
+      "price": 45.99,
+      "discountPercentage": 15.0,
+      "rating": 4.5,
+      "category": "home-decoration",
+      "thumbnail": "images/lamp.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Aromatic Scented Candles Set",
+      "description": "Pack of 4 soy wax candles with lavender, rose, vanilla, and jasmine fragrances.",
+      "price": 24.50,
+      "discountPercentage": 20.0,
+      "rating": 4.8,
+      "category": "home-decoration",
+      "thumbnail": "images/candle.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Minimalist Ceramic Vase",
+      "description": "Matte finish white ceramic vase, perfect for dried pampas grass or fresh flowers.",
+      "price": 29.99,
+      "discountPercentage": 10.0,
+      "rating": 4.6,
+      "category": "home-decoration",
+      "thumbnail": "images/vase.jpg"
+    },
+    {
+      "id": 23,
+      "title": "Abstract Wall Art Prints",
+      "description": "Set of 3 mid-century canvas wall art illustrations (frames not included).",
+      "price": 19.99,
+      "discountPercentage": 5.0,
+      "rating": 4.3,
+      "category": "home-decoration",
+      "thumbnail": "images/wall.jpg"
+    },
+    {
+      "id": 24,
+      "title": "Macrame Plant Hanger",
+      "description": "Handmade cotton rope hanging basket for indoor house plants and succulents.",
+      "price": 15.00,
+      "discountPercentage": 10.0,
+      "rating": 4.7,
+      "category": "home-decoration",
+      "thumbnail": "images/leaf.jpg"
+    },
+    {
+      "id": 25,
+      "title": "Geometric Area Rug",
+      "description": "Soft shag carpet with Nordic-style patterns, perfect for living room aesthetics.",
+      "price": 115.00,
+      "discountPercentage": 13.0,
+      "rating": 4.4,
+      "category": "home-decoration",
+      "thumbnail": "images/rug.jpg"
+    },
+    {
+      "id": 26,
+      "title": "Metal Wire Storage Basket",
+      "description": "Rose gold organizer basket with handles for books, cosmetics, or pantry storage.",
+      "price": 18.50,
+      "discountPercentage": 12.0,
+      "rating": 4.5,
+      "category": "home-decoration",
+      "thumbnail": "images/flower.jpg"
+    },
+    {
+      "id": 27,
+      "title": "Premium Coffee Grinder",
+      "description": "Conical burr coffee grinder with adjustable settings for espresso or French press.",
+      "price": 79.99,
+      "discountPercentage": 10.0,
+      "rating": 4.8,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/coffee.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Non-Stick Cookware Set",
+      "description": "12-piece ceramic kitchen pots and pans set, toxin-free and dishwasher safe.",
+      "price": 149.00,
+      "discountPercentage": 15.0,
+      "rating": 4.7,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/rice.jpg"
+    },
+    {
+      "id": 29,
+      "title": "Electric Kettle Stainless Steel",
+      "description": "Fast boiling water dispenser with auto shut-off and boil dry protection.",
+      "price": 34.99,
+      "discountPercentage": 8.0,
+      "rating": 4.6,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/tea.jpg"
+    },
+    {
+      "id": 30,
+      "title": "4-Slice Digital Toaster",
+      "description": "Extra wide slots with LED screen countdown timers and multiple browning levels.",
+      "price": 59.99,
+      "discountPercentage": 11.0,
+      "rating": 4.4,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/slice.jpg"
+    },
+    {
+      "id": 31,
+      "title": "Professional Chef Knife",
+      "description": "8-inch Japanese Damascus stainless steel kitchen knife with ergonomic wood handle.",
+      "price": 49.50,
+      "discountPercentage": 10.0,
+      "rating": 4.9,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/zig.jpg"
+    },
+    {
+      "id": 32,
+      "title": "Premium Wooden Spice Jar Set",
+      "description": "12 glass seasoning jars with airtight bamboo lids and minimalist labels.",
+      "price": 28.00,
+      "discountPercentage": 5.0,
+      "rating": 4.6,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/or.jpg"
+    },
+    {
+      "id": 33,
+      "title": "Air Fryer XL 5.8QT",
+      "description": "Crispy fried food with 85% less oil. 10-in-1 presets with easy cleanup.",
+      "price": 109.99,
+      "discountPercentage": 20.0,
+      "rating": 4.8,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/fyer.jpg"
+    },
+    {
+      "id": 34,
+      "title": "Retro Drip Coffee Maker",
+      "description": "12-cup glass carafe with vintage pastel body and programmable auto-brew.",
+      "price": 69.99,
+      "discountPercentage": 10.0,
+      "rating": 4.5,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/drip.jpg"
+    },
+    {
+      "id": 35,
+      "title": "Silicone Utensil Spatula Set",
+      "description": "Premium kitchen cooking utensils with heat resistant silicone heads and beechwood handles.",
+      "price": 22.99,
+      "discountPercentage": 15.0,
+      "rating": 4.7,
+      "category": "kitchen-accessories",
+      "thumbnail": "images/sili.jpg"
+    },
+    {
+      "id": 36,
+      "title": "Waterproof Mascara Black",
+      "description": "Volumizing and lengthening lash mascara that stays put all day without smudging.",
+      "price": 14.99,
+      "discountPercentage": 10.0,
+      "rating": 4.3,
+      "category": "cosmetics",
+      "thumbnail": "images/mascara.jpg"
+    },
+    {
+      "id": 37,
+      "title": "Matte Lipstick Set",
+      "description": "Pack of 6 long-lasting, highly pigmented nude and pink lip shades with velvet finish.",
+      "price": 26.00,
+      "discountPercentage": 15.0,
+      "rating": 4.6,
+      "category": "cosmetics",
+      "thumbnail": "images/matte.jpg"
+    },
+    {
+      "id": 38,
+      "title": "Hydrating Face Serum",
+      "description": "Pure Hyaluronic Acid and Vitamin B5 serum for plump, radiant, and hydrated skin.",
+      "price": 19.50,
+      "discountPercentage": 12.0,
+      "rating": 4.8,
+      "category": "cosmetics",
+      "thumbnail": "images/serum.jpg"
+    },
+    {
+      "id": 39,
+      "title": "Vitamin C Glow Cream",
+      "description": "Anti-aging moisturizer that brightens skin tone, fades spots, and boosts collagen.",
+      "price": 24.99,
+      "discountPercentage": 10.0,
+      "rating": 4.5,
+      "category": "cosmetics",
+      "thumbnail": "images/c.jpg"
+    },
+    {
+      "id": 40,
+      "title": "Sunscreen Gel SPF 50",
+      "description": "Broad-spectrum UVA/UVB protection, lightweight non-greasy formula with zero white cast.",
+      "price": 16.00,
+      "discountPercentage": 5.0,
+      "rating": 4.7,
+      "category": "cosmetics",
+      "thumbnail": "images/sun.jpg"
+    },
+    {
+      "id": 41,
+      "title": "French Lavender Perfume",
+      "description": "Luxury floral eau de parfum for women with vanilla, white musk, and lavender notes.",
+      "price": 65.00,
+      "discountPercentage": 10.0,
+      "rating": 4.8,
+      "category": "cosmetics",
+      "thumbnail": "images/frag.jpg"
+    },
+    {
+      "id": 42,
+      "title": "Professional Makeup Brushes",
+      "description": "15-piece synthetic makeup brush set with elegant carrying pouch.",
+      "price": 32.50,
+      "discountPercentage": 18.0,
+      "rating": 4.6,
+      "category": "cosmetics",
+      "thumbnail": "images/bru.jpg"
+    },
+    {
+      "id": 43,
+      "title": "Clay Face Mask Green Tea",
+      "description": "Deep cleansing kaolin clay mask that reduces blackheads and minimizes pores.",
+      "price": 14.00,
+      "discountPercentage": 20.0,
+      "rating": 4.4,
+      "category": "cosmetics",
+      "thumbnail": "images/green.jpg"
+    },
+    {
+      "id": 44,
+      "title": "Men's Leather Wallet",
+      "description": "Classic bifold wallet made of genuine cowhide leather with RFID blocking tech.",
+      "price": 28.00,
+      "discountPercentage": 10.0,
+      "rating": 4.5,
+      "category": "fashion",
+      "thumbnail": "images/wallet.jpg"
+    },
+    {
+      "id": 45,
+      "title": "Canvas Unisex Backpack",
+      "description": "Vintage laptop travel rucksack with leather straps and multiple pockets.",
+      "price": 45.99,
+      "discountPercentage": 15.0,
+      "rating": 4.7,
+      "category": "fashion",
+      "thumbnail": "images/uni.jpg"
+    },
+    {
+      "id": 46,
+      "title": "Classic Aviator Sunglasses",
+      "description": "Polarized UV400 protective metal frame eyewear for men and women.",
+      "price": 19.99,
+      "discountPercentage": 8.0,
+      "rating": 4.4,
+      "category": "fashion",
+      "thumbnail": "images/gla.jpg"
+    },
+    {
+      "id": 47,
+      "title": "Premium Chronograph Watch",
+      "description": "Quartz analog wristwatch with premium silver steel strap and black dial.",
+      "price": 149.00,
+      "discountPercentage": 20.0,
+      "rating": 4.8,
+      "category": "fashion",
+      "thumbnail": "images/watch.jpg"
+    },
+    {
+      "id": 48,
+      "title": "Unisex Cotton Hoodie",
+      "description": "Ultra-soft minimalist casual pullover hoodie with fleece lining and drawstrings.",
+      "price": 39.99,
+      "discountPercentage": 12.0,
+      "rating": 4.6,
+      "category": "fashion",
+      "thumbnail": "images/up.jpg"
+    },
+    {
+      "id": 49,
+      "title": "Leather Chelsea Boots",
+      "description": "Slip-on ankle boots with elastic side panels and durable anti-skid rubber soles.",
+      "price": 85.00,
+      "discountPercentage": 10.0,
+      "rating": 4.6,
+      "category": "fashion",
+      "thumbnail": "images/black.jpg"
+    },
+    {
+      "id": 50,
+      "title": "Gold Plated Hoop Earrings",
+      "description": "14k gold-filled thin lightweight hoop earrings for sensitive ears.",
+      "price": 18.00,
+      "discountPercentage": 5.0,
+      "rating": 4.7,
+      "category": "fashion",
+      "thumbnail": "images/gold.jpg"
+    },
+    {
+      "id": 51,
+      "title": "Activewear Running Shoes",
+      "description": "Breathable knitted upper trainers with cushion sole for gym and sports.",
+      "price": 55.00,
+      "discountPercentage": 15.0,
+      "rating": 4.5,
+      "category": "fashion",
+      "thumbnail": "images/ti.jpg"
+    },
+    {
+      "id": 52,
+      "title": "Oatmeal Milk organic Soap",
+      "description": "Handmade cold-process botanical soap bars with natural essential oils.",
+      "price": 8.50,
+      "discountPercentage": 5.0,
+      "rating": 4.8,
+      "category": "groceries",
+      "thumbnail": "images/oat.jpg"
+    },
+    {
+      "id": 53,
+      "title": "Organic Matcha Green Tea",
+      "description": "100% ceremonial grade Japanese green tea powder packed with antioxidants.",
+      "price": 22.00,
+      "discountPercentage": 10.0,
+      "rating": 4.9,
+      "category": "groceries",
+      "thumbnail": "images/mat.jpg"
+    },
+    {
+      "id": 54,
+      "title": "Raw Honey Jar 500g",
+      "description": "Pure unpasteurized wild flower bee honey, direct from organic farms.",
+      "price": 12.99,
+      "discountPercentage": 8.0,
+      "rating": 4.7,
+      "category": "groceries",
+      "thumbnail": "images/jam.jpg"
+    },
+    {
+      "id": 55,
+      "title": "Vacuum Insulated Tumbler",
+      "description": "Double-wall travel coffee flask with straw that keeps beverages cold or hot for 12 hours.",
+      "price": 18.99,
+      "discountPercentage": 12.0,
+      "rating": 4.6,
+      "category": "groceries",
+      "thumbnail": "images/tumb.jpg"
+    },
+    {
+      "id": 56,
+      "title": "Extra Virgin Olive Oil",
+      "description": "First cold pressed Spanish cooking oil, ideal for dressings and low-heat cooking.",
+      "price": 16.50,
+      "discountPercentage": 10.0,
+      "rating": 4.7,
+      "category": "groceries",
+      "thumbnail": "images/ol.jpg"
+    },
+    {
+      "id": 57,
+      "title": "Raw Whole Almonds 1kg",
+      "description": "Crispy unsalted raw almonds, premium quality rich in dietary fibers.",
+      "price": 15.00,
+      "discountPercentage": 15.0,
+      "rating": 4.8,
+      "category": "groceries",
+      "thumbnail": "images/raw.jpg"
+    },
+    {
+      "id": 58,
+      "title": "Organic Coffee Beans",
+      "description": "Medium-dark roast whole Arabica coffee beans with rich chocolatey notes.",
+      "price": 19.99,
+      "discountPercentage": 5.0,
+      "rating": 4.9,
+      "category": "groceries",
+      "thumbnail": "images/bean.jpg"
+    },
+    {
+      "id": 59,
+      "title": "Portable Protein Shaker",
+      "description": "Leak-proof gym shake bottle with mixing whisk ball and powder compartment.",
+      "price": 11.99,
+      "discountPercentage": 10.0,
+      "rating": 4.5,
+      "category": "groceries",
+      "thumbnail": "images/sha.jpg"
+    },
+    {
+      "id": 60,
+      "title": "Eco Friendly Yoga Mat",
+      "description": "Non-slip lightweight TPE material exercises mat with alignment lines.",
+      "price": 29.99,
+      "discountPercentage": 15.0,
+      "rating": 4.7,
+      "category": "groceries",
+      "thumbnail": "images/ma.jpg"
+    }
+  ]
+}

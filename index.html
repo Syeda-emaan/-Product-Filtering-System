@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCart | Premium Multi-Product Catalog</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Enhancement */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(21, 34, 48, 0.97) 0%, rgba(44, 69, 92, 0.93) 100%), 
+                        url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80') !important;
+            padding: 120px 0 !important;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 40px;
+        }
+        .hero-badge {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #fff;
+            display: inline-block;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+        }
+        .hero-content h1 {
+            font-size: 54px !important;
+            letter-spacing: -1px;
+            margin-bottom: 24px !important;
+        }
+        .hero-image-mockup {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+        .hero-image-mockup img {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 24px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Quick Categories Pills Section */
+        .quick-tags-container {
+            margin: -20px auto 40px auto;
+            display: flex;
+            gap: 12px;
+            overflow-x: auto;
+            padding: 10px 5px;
+            white-space: nowrap;
+        }
+        .quick-tag {
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary-color);
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+        .quick-tag:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+            background: var(--accent-light);
+        }
+
+        /* Professional About Us Layout */
+        .about-section {
+            padding: 90px 0;
+            background-color: var(--white);
+            border-top: 1px solid var(--border-color);
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .about-text h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 16px;
+        }
+        .about-text .accent-bar {
+            width: 60px;
+            height: 4px;
+            background-color: var(--accent-color);
+            margin-bottom: 24px;
+            border-radius: 2px;
+        }
+        .about-text p {
+            color: var(--text-muted);
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        .about-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .stat-box {
+            padding: 24px;
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+        }
+        .stat-box h3 {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 6px;
+        }
+        .stat-box p {
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        /* Feature Cards Interactive Styling */
+        .feature-card {
+            cursor: pointer;
+            transition: var(--transition) !important;
+        }
+        .feature-card:hover {
+            transform: translateY(-4px);
+        }
+        .feature-card:hover i {
+            background-color: var(--primary-color) !important;
+            color: var(--white) !important;
+        }
+
+        /* Modern Popup Modal Styles */
+        .trust-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        .trust-modal-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .trust-modal {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            position: relative;
+            transform: scale(0.9);
+            transition: transform 0.3s ease;
+            border: 1px solid var(--border-color);
+        }
+        .trust-modal-overlay.active .trust-modal {
+            transform: scale(1);
+        }
+        .modal-close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--bg-light);
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--text-muted);
+            transition: var(--transition);
+        }
+        .modal-close-btn:hover {
+            background: #fee2e2;
+            color: #ef4444;
+        }
+        .modal-header-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 16px;
+        }
+        .modal-header-info i {
+            font-size: 28px;
+            color: var(--accent-color);
+            background: var(--accent-light);
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal-header-info h3 {
+            font-size: 20px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        .modal-body-text p {
+            color: var(--text-muted);
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+        .modal-body-text ul {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0;
+        }
+        .modal-body-text ul li {
+            font-size: 14px;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .modal-body-text ul li i {
+            color: #22c55e;
+        }
+
+        /* Enhanced FAQ Accordion Layout */
+        .faq-section {
+            padding: 90px 0;
+            background-color: var(--bg-light);
+            border-top: 1px solid var(--border-color);
+        }
+        .faq-section h2 {
+            text-align: center;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+        }
+        .faq-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 50px;
+            font-size: 16px;
+        }
+        .faq-grid {
+            max-width: 750px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            padding: 24px;
+            background-color: var(--white);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: var(--accent-color);
+            box-shadow: var(--shadow-sm);
+        }
+        .faq-item h4 {
+            color: var(--primary-color);
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .faq-item h4 i {
+            color: var(--accent-color);
+            font-size: 14px;
+        }
+        .faq-item p {
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.6;
+            padding-left: 24px;
+        }
+
+        /* Interactive Cart Sidebar Drawer CSS */
+        .cart-sidebar-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.4);
+            backdrop-filter: blur(3px);
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        .cart-sidebar-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .cart-sidebar {
+            position: fixed;
+            top: 0;
+            right: -400px;
+            width: 400px;
+            max-width: 100%;
+            height: 100%;
+            background: var(--white);
+            box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+            z-index: 1001;
+            display: flex;
+            flex-direction: column;
+            transition: right 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .cart-sidebar-overlay.active .cart-sidebar {
+            right: 0;
+        }
+        .cart-sidebar-header {
+            padding: 24px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cart-sidebar-header h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        .close-cart-btn {
+            background: none;
+            border: none;
+            font-size: 20px;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .close-cart-btn:hover {
+            color: #ef4444;
+        }
+        .cart-items-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .cart-item {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 16px;
+        }
+        .cart-item-img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            background: var(--bg-light);
+            border-radius: 8px;
+            padding: 5px;
+        }
+        .cart-item-details {
+            flex: 1;
+        }
+        .cart-item-details h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 4px;
+        }
+        .cart-item-details p {
+            font-size: 13px;
+            color: var(--accent-color);
+            font-weight: 700;
+        }
+        .remove-item-btn {
+            background: var(--bg-light);
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            color: var(--text-muted);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .remove-item-btn:hover {
+            background: #fee2e2;
+            color: #ef4444;
+        }
+        .cart-sidebar-footer {
+            padding: 24px;
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-light);
+        }
+        .cart-total-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 16px;
+        }
+        .checkout-btn {
+            width: 100%;
+            background: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .checkout-btn:hover {
+            background: var(--accent-color);
+        }
+        .empty-cart-message {
+            text-align: center;
+            color: var(--text-muted);
+            margin-top: 50px;
+            font-size: 15px;
+        }
+
+        /* Custom Screen Alert Dialog Interface */
+        .custom-alert-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease;
+        }
+        .custom-alert-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .custom-alert-box {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 420px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            border: 1px solid var(--border-color);
+            transform: scale(0.95);
+            transition: transform 0.2s ease;
+        }
+        .custom-alert-overlay.active .custom-alert-box {
+            transform: scale(1);
+        }
+        .alert-icon-circle {
+            width: 64px;
+            height: 64px;
+            background: var(--accent-light);
+            color: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin: 0 auto 18px auto;
+        }
+        .alert-icon-circle.error-mode {
+            background: #fee2e2;
+            color: #ef4444;
+        }
+        .alert-icon-circle.success-mode {
+            background: #dcfce7;
+            color: #22c55e;
+        }
+        .custom-alert-box h3 {
+            color: var(--primary-color);
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .custom-alert-box p {
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+        .alert-action-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+        .alert-btn-confirm {
+            background: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .alert-btn-confirm:hover {
+            background: var(--accent-color);
+        }
+        .alert-btn-cancel {
+            background: var(--bg-light);
+            color: var(--text-muted);
+            border: 1px solid var(--border-color);
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .alert-btn-cancel:hover {
+            background: #fee2e2;
+            color: #ef4444;
+        }
+
+        /* Checkout Layout Panels Styling */
+        .checkout-form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            text-align: left;
+            margin-top: 16px;
+        }
+        .checkout-form-group input {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            outline: none;
+            font-size: 14px;
+            background: var(--bg-light);
+            transition: var(--transition);
+        }
+        .checkout-form-group input:focus {
+            border-color: var(--accent-color);
+            background: #fff;
+        }
+        .checkout-form-group input.input-error {
+            border-color: #ef4444 !important;
+            background: #fff5f5;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid, .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .about-text .accent-bar {
+                margin: 0 auto 24px auto;
+            }
+            .hero-content h1 {
+                font-size: 38px !important;
+            }
+            .hero-image-mockup {
+                display: none;
+            }
+            .cart-sidebar {
+                width: 100%;
+                right: -100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+   <!-- Header / Navigation (With Hamburger Toggle System) -->
+   <!-- Header / Navigation (With Clean Left-to-Right Flex Structure) -->
+    <header class="main-header">
+        <div class="container header-container">
+            
+            <!-- Left Side Elements Group -->
+            <div class="header-left-group">
+                <!-- Hamburger Button (Only shows on mobile, extreme left) -->
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fa-solid fa-bag-shopping"></i> NovaCart
+                </div>
+            </div>
+
+            <!-- Navigation Links (Hidden on mobile, visible on desktop) -->
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="active">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            
+            <!-- Right Side Elements Group (Always on extreme right) -->
+            <div class="header-actions">
+                <button class="cart-btn" onclick="toggleCartDrawer()">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+            
+        </div>
+    </header>
+
+    <!-- Enhanced Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-sparkles"></i> New Season Launch</span>
+                <h1>Elevate Your Style.<br>Everyday Essentials.</h1>
+                <p>Discover the perfect blend of trends, functionality, and premium quality with our handpicked A to Z collections.</p>
+                <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Explore Shop <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="hero-image-mockup">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Premium Shopping">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Product Catalog Area -->
+    <main class="container catalog-section" id="products">
+        
+        <!-- Quick Categories Tags -->
+        <div class="quick-tags-container">
+            <div class="quick-tag" onclick="document.getElementById('category-select').value='all'; document.getElementById('category-select').dispatchEvent(new Event('change'));">✨ All Collection</div>
+            <div class="quick-tag" onclick="document.getElementById('category-select').value='laptops'; document.getElementById('category-select').dispatchEvent(new Event('change'));">💻 Tech Essentials</div>
+            <div class="quick-tag" onclick="document.getElementById('category-select').value='fragrances'; document.getElementById('category-select').dispatchEvent(new Event('change'));">🌸 Premium Perfumes</div>
+            <div class="quick-tag" onclick="document.getElementById('category-select').value='skincare'; document.getElementById('category-select').dispatchEvent(new Event('change'));">🧴 Skincare</div>
+        </div>
+
+        <!-- Controls Bar -->
+       <div class="controls-bar">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search products...">
+            </div>
+
+            <div class="controls-group">
+                <div class="select-wrapper">
+                    <select id="category-select">
+                        <option value="all">All Categories</option>
+                    </select>
+                </div>
+
+                <div class="select-wrapper">
+                    <select id="sort-select">
+                        <option value="default">Sort By</option>
+                        <option value="price-low-high">Price: Low to High</option>
+                        <option value="price-high-low">Price: High to Low</option>
+                        <option value="rating">Popularity (Rating)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="results-meta">
+            <p class="results-count">Showing <span id="count-value">0</span> products</p>
+            <div class="active-filters" id="active-filters"></div>
+        </div>
+
+        <div class="loader-container" id="loader">
+            <div class="shimmer-card"></div>
+            <div class="shimmer-card"></div>
+            <div class="shimmer-card"></div>
+            <div class="shimmer-card"></div>
+        </div>
+
+        <div class="products-grid hidden" id="products-grid"></div>
+
+        <div class="empty-state hidden" id="empty-state">
+            <i class="fa-regular fa-face-frown empty-icon"></i>
+            <h3>No products found</h3>
+            <p>We couldn't find any products matching your current criteria. Try adjusting your search or filters!</p>
+            <button class="btn-secondary" id="reset-filters-btn">Reset Filters</button>
+        </div>
+
+    </main>
+
+    <!-- Professional About Us Section -->
+    <section class="about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Behind NovaCart</h2>
+                <div class="accent-bar"></div>
+                <p>Founded with a vision to redefine digital shopping, NovaCart brings you a curated database of premium products ranging from everyday functional tech accessories to luxury cosmetics.</p>
+                <p>We combine seamless algorithmic performance with a strict quality-first philosophy, ensuring that your user experience is as fluid as our technology stack.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>10k+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-box">
+                    <h3>99.4%</h3>
+                    <p>Satisfaction Rate</p>
+                </div>
+                <div class="stat-box">
+                    <h3>24/7</h3>
+                    <p>Active Architecture</p>
+                </div>
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Secure Handshakes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Trust Section -->
+    <section class="features-section">
+        <div class="container features-grid">
+            <div class="feature-card" onclick="openTrustModal('shipping')">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div>
+                    <h4>Free Shipping</h4>
+                    <p>On orders over $150</p>
+                </div>
+            </div>
+            <div class="feature-card" onclick="openTrustModal('refund')">
+                <i class="fa-solid fa-rotate-left"></i>
+                <div>
+                    <h4>Money-back</h4>
+                    <p>30 days guarantee</p>
+                </div>
+            </div>
+            <div class="feature-card" onclick="openTrustModal('payments')">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                    <h4>Secure Payments</h4>
+                    <p>Secured by Stripe</p>
+                </div>
+            </div>
+            <div class="feature-card" onclick="openTrustModal('support')">
+                <i class="fa-solid fa-headset"></i>
+                <div>
+                    <h4>Corporate Support</h4>
+                    <p>Phone and email helpdesk</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <p class="faq-subtitle">Got questions? We've got answers. Find help regarding your shopping experience.</p>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4><i class="fa-solid fa-circle-question"></i> What is the standard delivery timeline?</h4>
+                    <p>Standard delivery typically takes 3-5 business days depending on your structural location. Tracking info will be provided instantly via mail.</p>
+                </div>
+                <div class="faq-item">
+                    <h4><i class="fa-solid fa-circle-question"></i> How do I process a return or exchange?</h4>
+                    <p>We provide a 30-day hassle-free money-back guarantee. Simply contact our support team with your order reference to generate a return token.</p>
+                </div>
+                <div class="faq-item">
+                    <h4><i class="fa-solid fa-circle-question"></i> Are payments secure on NovaCart?</h4>
+                    <p>Absolutely. All transactions are securely audited and processed via corporate grade Stripe integration with end-to-end encryption layers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Popup Modal -->
+    <div class="trust-modal-overlay" id="trust-modal-overlay" onclick="closeTrustModal(event)">
+        <div class="trust-modal" onclick="event.stopPropagation()">
+            <button class="modal-close-btn" onclick="closeTrustModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header-info">
+                <i id="modal-icon" class="fa-solid fa-truck-fast"></i>
+                <div>
+                    <h3 id="modal-title">Shipping Policy</h3>
+                </div>
+            </div>
+            <div class="modal-body-text" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Interactive Cart Drawer Modal markup -->
+    <div class="cart-sidebar-overlay" id="cart-sidebar-overlay" onclick="toggleCartDrawer()">
+        <div class="cart-sidebar" onclick="event.stopPropagation()">
+            <div class="cart-sidebar-header">
+                <h3>Shopping Cart (<span id="drawer-cart-count">0</span>)</h3>
+                <button class="close-cart-btn" onclick="toggleCartDrawer()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items-container" id="cart-items-container">
+                <p class="empty-cart-message">Your cart is empty.</p>
+            </div>
+            <div class="cart-sidebar-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cart-total-price">$0.00</span>
+                </div>
+                <button class="checkout-btn" onclick="openCheckoutModal()">Proceed To Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Beautiful Custom Dialog Alert System Box -->
+    <div class="custom-alert-overlay" id="custom-alert-overlay">
+        <div class="custom-alert-box">
+            <div class="alert-icon-circle" id="alert-box-icon-container"><i class="fa-solid fa-cart-plus" id="alert-box-icon"></i></div>
+            <h3 id="alert-box-title">Confirm Action</h3>
+            <p id="alert-box-message">Are you sure you want to add this item to your shopping cart?</p>
+            <div class="alert-action-buttons">
+                <button class="alert-btn-confirm" id="alert-btn-ok">Confirm OK</button>
+                <button class="alert-btn-cancel" id="alert-btn-close" onclick="closeCustomAlert()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Working Checkout Popup Form Invoice Modal -->
+    <div class="trust-modal-overlay" id="checkout-modal-overlay" onclick="document.getElementById('checkout-modal-overlay').classList.remove('active')">
+        <div class="trust-modal" onclick="event.stopPropagation()">
+            <button class="modal-close-btn" onclick="document.getElementById('checkout-modal-overlay').classList.remove('active')"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header-info">
+                <i class="fa-solid fa-credit-card"></i>
+                <div>
+                    <h3>Secure Checkout Gateway</h3>
+                </div>
+            </div>
+            <div class="modal-body-text">
+                <p>You are processing a secure gateway purchase session. Please verify your transactional details:</p>
+                <div class="stat-box" style="margin: 14px 0; padding: 16px; background: var(--accent-light); border-color: var(--accent-color);">
+                    <p style="font-weight: 700; color: var(--primary-color); font-size: 16px;">Final Payable Amount: <span id="checkout-payable-total" style="color: var(--accent-color); font-size: 20px;">$0.00</span></p>
+                </div>
+                <div class="checkout-form-group">
+                    <input type="text" id="checkout-name" placeholder="Full Legal Name" required>
+                    <input type="email" id="checkout-email" placeholder="Email Address for Digital Invoice" required>
+                    <input type="text" id="checkout-address" placeholder="Shipping Address (Street, City, Zip Code)" required>
+                </div>
+                <button class="checkout-btn" style="margin-top: 20px;" onclick="validateAndPlaceOrder()">Place Verified Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer">
+        <p>&copy; 2026 NovaCart. Built with ❤️ and Pure JavaScript.</p>
+    </footer>
+
+    <!-- Interactive script for Modals & Form Logic -->
+    <script>
+        const modalData = {
+            shipping: {
+                title: 'Free Shipping Policy',
+                icon: 'fa-truck-fast',
+                content: `<p>Orders over <strong>$150</strong> are eligible for absolute free standard delivery.</p>`
+            },
+            refund: {
+                title: '30-Day Money-back Guarantee',
+                icon: 'fa-rotate-left',
+                content: `<p>If you are not satisfied, you can safely return it within 30 days for a full refund.</p>`
+            },
+            payments: {
+                title: 'Stripe Guaranteed Safe Checkouts',
+                icon: 'fa-shield-halved',
+                content: `<p>Fully Secured by Stripe Encryption layers. AES-256 Bit SSL Encryption protocols.</p>`
+            },
+            support: {
+                title: '24/7 Corporate Support Helpdesk',
+                icon: 'fa-headset',
+                content: `<p>Our support agents are standing by around the clock to assist you via email or phone.</p>`
+            }
+        };
+
+        function openTrustModal(type) {
+            const data = modalData[type];
+            if (!data) return;
+            document.getElementById('modal-title').innerText = data.title;
+            document.getElementById('modal-icon').className = `fa-solid ${data.icon}`;
+            document.getElementById('modal-body').innerHTML = data.content;
+            document.getElementById('trust-modal-overlay').classList.add('active');
+        }
+
+        function closeTrustModal() {
+            document.getElementById('trust-modal-overlay').classList.remove('active');
+        }
+
+        function toggleCartDrawer() {
+            document.getElementById('cart-sidebar-overlay').classList.toggle('active');
+        }
+
+        /* Fixed Global triggerCustomAlert with persistent Callback binding */
+        function triggerCustomAlert(title, message, mode = 'confirm', onConfirmCallback = null) {
+            document.getElementById('alert-box-title').innerText = title;
+            document.getElementById('alert-box-message').innerText = message;
+            
+            const iconContainer = document.getElementById('alert-box-icon-container');
+            const iconElement = document.getElementById('alert-box-icon');
+            const confirmBtn = document.getElementById('alert-btn-ok');
+            const cancelBtn = document.getElementById('alert-btn-close');
+            
+            iconContainer.className = 'alert-icon-circle';
+            cancelBtn.style.display = 'inline-block';
+            confirmBtn.innerText = 'Confirm OK';
+
+            if (mode === 'confirm') {
+                iconElement.className = 'fa-solid fa-cart-plus';
+            } else if (mode === 'error') {
+                iconContainer.classList.add('error-mode');
+                iconElement.className = 'fa-solid fa-circle-exclamation';
+                cancelBtn.style.display = 'none';
+                confirmBtn.innerText = 'Try Again';
+            } else if (mode === 'success') {
+                iconContainer.classList.add('success-mode');
+                iconElement.className = 'fa-solid fa-circle-check';
+                cancelBtn.style.display = 'none';
+                confirmBtn.innerText = 'Awesome';
+            }
+            
+            // Re-bind click event cleanly to avoid memory leaks or dropped references
+            const newConfirmBtn = confirmBtn.cloneNode(true);
+            confirmBtn.parentNode.replaceChild(newConfirmBtn, confirmBtn);
+            
+            newConfirmBtn.addEventListener('click', () => {
+                closeCustomAlert();
+                if (onConfirmCallback && typeof onConfirmCallback === 'function') {
+                    onConfirmCallback();
+                }
+            });
+
+            document.getElementById('custom-alert-overlay').classList.add('active');
+        }
+
+        function closeCustomAlert() {
+            document.getElementById('custom-alert-overlay').classList.remove('active');
+        }
+
+        function openCheckoutModal() {
+            const currentTotal = document.getElementById('cart-total-price').textContent;
+            if (currentTotal === '$0.00' || currentTotal === '0' || currentTotal === '$0') {
+                triggerCustomAlert('Empty Cart', 'Your shopping cart database is currently empty. Please add items first.', 'error');
+                return;
+            }
+            document.querySelectorAll('.checkout-form-group input').forEach(el => el.classList.remove('input-error'));
+            document.getElementById('checkout-payable-total').textContent = currentTotal;
+            document.getElementById('checkout-modal-overlay').classList.add('active');
+        }
+
+        function validateAndPlaceOrder() {
+            const nameInput = document.getElementById('checkout-name');
+            const emailInput = document.getElementById('checkout-email');
+            const addressInput = document.getElementById('checkout-address');
+
+            const nameValue = nameInput.value.trim();
+            const emailValue = emailInput.value.trim();
+            const addressValue = addressInput.value.trim();
+
+            let hasError = false;
+
+            nameInput.classList.remove('input-error');
+            emailInput.classList.remove('input-error');
+            addressInput.classList.remove('input-error');
+
+            const nameRegex = /^[a-zA-Z\s]{2,30}$/;
+            if (!nameValue || !nameRegex.test(nameValue)) {
+                nameInput.classList.add('input-error');
+                hasError = true;
+            }
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailValue || !emailRegex.test(emailValue)) {
+                emailInput.classList.add('input-error');
+                hasError = true;
+            }
+
+            if (addressValue.length < 5) {
+                addressInput.classList.add('input-error');
+                hasError = true;
+            }
+
+            if (hasError) {
+                triggerCustomAlert('Validation Failed', 'Please provide a valid numeric-free legal name, genuine email address, and complete physical shipping address destination details.', 'error');
+                return;
+            }
+
+            document.getElementById('checkout-modal-overlay').classList.remove('active');
+            
+            if (window.resetCartDatabaseAndUI) {
+                window.resetCartDatabaseAndUI();
+            }
+
+            nameInput.value = '';
+            emailInput.value = '';
+            addressInput.value = '';
+
+            document.getElementById('cart-sidebar-overlay').classList.remove('active');
+            triggerCustomAlert('Order Captured!', 'Your transaction was successful! An encrypted structural token invoice has been dispatched to your email.', 'success');
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
